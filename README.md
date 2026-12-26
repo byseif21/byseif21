@@ -12,7 +12,7 @@
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat&logo=instagram&logoColor=white)](https://instagram.com/byseif21)
 [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=flat&logo=twitter&logoColor=white)](https://twitter.com/byseif21)
 [![Portfolio](https://img.shields.io/badge/Portfolio-%2300A98F.svg?style=flat&logo=About.me&logoColor=white)](https://seifsoliman.netlify.app/)
-[![Resume](https://img.shields.io/badge/Resume-%23333.svg?style=flat&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1YEh2i_sf_qytVzCmkX-4lGp1e9acKUiT/view)
+[![Resume](https://img.shields.io/badge/Resume-%23333.svg?style=flat&logo=googledrive&logoColor=white)](https://seifsoliman.me/Seif-Soliman-CV.pdf)
 
 ---
 
